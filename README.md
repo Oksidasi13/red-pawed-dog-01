@@ -1,0 +1,5 @@
+# Santa Paws Pleads Innocent
+
+[![make.fun](https://make.fun/badge/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d.svg)](https://make.fun/bounty/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d) [![rank](https://make.fun/badge/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d/Oksidasi13/red-pawed-dog-01/rank.svg)](https://make.fun/bounty/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d) [![reward](https://make.fun/badge/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d/Oksidasi13/red-pawed-dog-01/reward.svg)](https://make.fun/bounty/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d)
+
+A make.fun entry: `entry.png` is a 1024x1024 picture of a dog caught red-pawed beside a ruined Christmas dinner, cranberry sauce on its muzzle and paws, trying to look innocent. `main.ts` validates the PNG signature, dimensions and 1 MiB cap, then copies it to `entry.png` in `MAKEFUN_OUTPUT_DIR` (default `/output`). Node standard library only; run with `node main.ts`.
